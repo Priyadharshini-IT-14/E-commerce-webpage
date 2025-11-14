@@ -176,19 +176,16 @@
     © 2025 Hikari Fashion | Be Stylish, Be You ✨
 </footer>
 
-<script>
-    // SHOW PAGES
+<script>
     function showPage(pageId) {
         document.querySelectorAll("section").forEach(sec => {
             sec.style.display = "none";
         });
         document.getElementById(pageId).style.display = "block";
     }
-
-    // Default page = home
+
     showPage('home');
-
-    // WISHLIST
+
     let wishlist = [];
 
     function addToWishlist(item) {
@@ -203,8 +200,7 @@
             list.innerHTML += "<li>" + i + "</li>";
         });
     }
-
-    // REGISTER
+
     function register() {
         let n = document.getElementById("regName").value;
         let e = document.getElementById("regEmail").value;
@@ -216,8 +212,7 @@
             alert("Registration Successful!");
         }
     }
-
-    // LOGIN
+
     function login() {
         let e = document.getElementById("loginEmail").value;
         let p = document.getElementById("loginPass").value;
